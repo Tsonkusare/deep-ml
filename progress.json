@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:20:30.508Z",
+  "generated_at": "2026-12-05T08:20:52.589Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -294,6 +294,19 @@
       "last_pushed_at": "2026-12-05T08:20:29.990Z",
       "language": "python",
       "lines": 53
+    },
+    "problem:1776": {
+      "kind": "problem",
+      "id": "1776",
+      "title": "Cholesky at Work: Triangular Solves, Log-Determinant and MVN Sampling",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1776",
+      "path": "problems/1776-cholesky-at-work-triangular-solves-log-determinant-and-mvn-sampling",
+      "first_solved_at": "2026-12-05T08:20:52.021Z",
+      "last_pushed_at": "2026-12-05T08:20:52.021Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
